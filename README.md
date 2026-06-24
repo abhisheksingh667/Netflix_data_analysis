@@ -144,22 +144,6 @@ Netflix-Data-Analysis/
 
 ---
 
-## Installation
-
-Clone the repository:
-
-git clone https://github.com/yourusername/Netflix-Data-Analysis.git
-
-Navigate to the project directory:
-
-cd Netflix-Data-Analysis
-
-Install dependencies:
-
-pip install -r requirements.txt
-
----
-
 ## Requirements
 
 - pandas
